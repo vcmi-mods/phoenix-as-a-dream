@@ -56,7 +56,10 @@
 			"alwaysFirst" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "enchanted",
-				"addInfo" : { "spell" : "phoenix-as-a-dream:alwaysFirst", "massive" : false }
+				"addInfo" : {
+					"spell" : "phoenix-as-a-dream:alwaysFirst",
+					"massive" : false
+				}
 			},
 			"castsAmount" : {
 				"type" : "CASTS",

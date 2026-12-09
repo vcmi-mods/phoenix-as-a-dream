@@ -210,7 +210,10 @@
 				"bonus" : {
 					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "enchanted",
-					"addInfo" : { "spell" : "core:fireShield", "massive" : false }
+					"addInfo" : {
+						"spell" : "core:fireShield",
+						"massive" : false
+					}
 				},
 				"values" : [
 					1,
@@ -229,7 +232,10 @@
 				"bonus" : {
 					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "enchanted",
-					"addInfo" : { "spell" : "core:protectWater", "massive" : false }
+					"addInfo" : {
+						"spell" : "core:protectWater",
+						"massive" : false
+					}
 				},
 				"values" : [
 					1,
