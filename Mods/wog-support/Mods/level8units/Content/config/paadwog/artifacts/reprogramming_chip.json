@@ -557,9 +557,14 @@
 			},
 			"specialUpg1" : {
 				"type" : "SPECIAL_UPGRADE",
-				"subtype" : "fireElemental",
 				"addInfo" : "ironGolem",
 				"limiters" : [
+					"allOf",
+					{
+						"type" : "CREATURE_TYPE_LIMITER",
+						"creature" : "fireElemental",
+						"includeUpgrades" : false
+					},
 					{
 						"type" : "HAS_ANOTHER_BONUS_LIMITER",
 						"bonusType" : "PRIMARY_SKILL",
@@ -571,9 +576,14 @@
 			},
 			"specialUpg2" : {
 				"type" : "SPECIAL_UPGRADE",
-				"subtype" : "energyElemental",
 				"addInfo" : "stoneGolem",
 				"limiters" : [
+					"allOf",
+					{
+						"type" : "CREATURE_TYPE_LIMITER",
+						"creature" : "energyElemental",
+						"includeUpgrades" : false
+					},
 					{
 						"type" : "HAS_ANOTHER_BONUS_LIMITER",
 						"bonusType" : "PRIMARY_SKILL",
@@ -585,9 +595,14 @@
 			},
 			"specialUpg3" : {
 				"type" : "SPECIAL_UPGRADE",
-				"subtype" : "paadHotFlameElement",
 				"addInfo" : "goldGolem",
 				"limiters" : [
+					"allOf",
+					{
+						"type" : "CREATURE_TYPE_LIMITER",
+						"creature" : "paadHotFlameElement",
+						"includeUpgrades" : false
+					},
 					{
 						"type" : "HAS_ANOTHER_BONUS_LIMITER",
 						"bonusType" : "PRIMARY_SKILL",
@@ -599,9 +614,14 @@
 			},
 			"specialUpg4" : {
 				"type" : "SPECIAL_UPGRADE",
-				"subtype" : "paadGoldenSunElement",
 				"addInfo" : "diamondGolem",
 				"limiters" : [
+					"allOf",
+					{
+						"type" : "CREATURE_TYPE_LIMITER",
+						"creature" : "paadGoldenSunElement",
+						"includeUpgrades" : false
+					},
 					{
 						"type" : "HAS_ANOTHER_BONUS_LIMITER",
 						"bonusType" : "PRIMARY_SKILL",
@@ -613,9 +633,14 @@
 			},
 			"specialUpg5" : {
 				"type" : "SPECIAL_UPGRADE",
-				"subtype" : "firebird",
 				"addInfo" : "giant",
 				"limiters" : [
+					"allOf",
+					{
+						"type" : "CREATURE_TYPE_LIMITER",
+						"creature" : "firebird",
+						"includeUpgrades" : false
+					},
 					{
 						"type" : "HAS_ANOTHER_BONUS_LIMITER",
 						"bonusType" : "PRIMARY_SKILL",
@@ -627,9 +652,14 @@
 			},
 			"specialUpg6" : {
 				"type" : "SPECIAL_UPGRADE",
-				"subtype" : "phoenix",
 				"addInfo" : "titan",
 				"limiters" : [
+					"allOf",
+					{
+						"type" : "CREATURE_TYPE_LIMITER",
+						"creature" : "phoenix",
+						"includeUpgrades" : false
+					},
 					{
 						"type" : "HAS_ANOTHER_BONUS_LIMITER",
 						"bonusType" : "PRIMARY_SKILL",
@@ -641,9 +671,14 @@
 			},
 			"specialUpg7" : {
 				"type" : "SPECIAL_UPGRADE",
-				"subtype" : "sacredPhoenix",
 				"addInfo" : "lordOfThunder",
 				"limiters" : [
+					"allOf",
+					{
+						"type" : "CREATURE_TYPE_LIMITER",
+						"creature" : "sacredPhoenix",
+						"includeUpgrades" : false
+					},
 					{
 						"type" : "HAS_ANOTHER_BONUS_LIMITER",
 						"bonusType" : "PRIMARY_SKILL",
@@ -655,9 +690,14 @@
 			},
 			"specialUpg8" : {
 				"type" : "SPECIAL_UPGRADE",
-				"subtype" : "ironGolem",
 				"addInfo" : "stoneGolem",
 				"limiters" : [
+					"allOf",
+					{
+						"type" : "CREATURE_TYPE_LIMITER",
+						"creature" : "ironGolem",
+						"includeUpgrades" : false
+					},
 					{
 						"type" : "HAS_ANOTHER_BONUS_LIMITER",
 						"bonusType" : "PRIMARY_SKILL",
@@ -669,9 +709,14 @@
 			},
 			"specialUpg9" : {
 				"type" : "SPECIAL_UPGRADE",
-				"subtype" : "stoneGolem",
 				"addInfo" : "goldGolem",
 				"limiters" : [
+					"allOf",
+					{
+						"type" : "CREATURE_TYPE_LIMITER",
+						"creature" : "stoneGolem",
+						"includeUpgrades" : false
+					},
 					{
 						"type" : "HAS_ANOTHER_BONUS_LIMITER",
 						"bonusType" : "PRIMARY_SKILL",
@@ -683,9 +728,14 @@
 			},
 			"specialUpg10" : {
 				"type" : "SPECIAL_UPGRADE",
-				"subtype" : "goldGolem",
 				"addInfo" : "diamondGolem",
 				"limiters" : [
+					"allOf",
+					{
+						"type" : "CREATURE_TYPE_LIMITER",
+						"creature" : "goldGolem",
+						"includeUpgrades" : false
+					},
 					{
 						"type" : "HAS_ANOTHER_BONUS_LIMITER",
 						"bonusType" : "PRIMARY_SKILL",
@@ -697,9 +747,14 @@
 			},
 			"specialUpg11" : {
 				"type" : "SPECIAL_UPGRADE",
-				"subtype" : "diamondGolem",
 				"addInfo" : "giant",
 				"limiters" : [
+					"allOf",
+					{
+						"type" : "CREATURE_TYPE_LIMITER",
+						"creature" : "diamondGolem",
+						"includeUpgrades" : false
+					},
 					{
 						"type" : "HAS_ANOTHER_BONUS_LIMITER",
 						"bonusType" : "PRIMARY_SKILL",
@@ -711,9 +766,14 @@
 			},
 			"specialUpg12" : {
 				"type" : "SPECIAL_UPGRADE",
-				"subtype" : "giant",
 				"addInfo" : "titan",
 				"limiters" : [
+					"allOf",
+					{
+						"type" : "CREATURE_TYPE_LIMITER",
+						"creature" : "giant",
+						"includeUpgrades" : false
+					},
 					{
 						"type" : "HAS_ANOTHER_BONUS_LIMITER",
 						"bonusType" : "PRIMARY_SKILL",
@@ -725,9 +785,14 @@
 			},
 			"specialUpg13" : {
 				"type" : "SPECIAL_UPGRADE",
-				"subtype" : "titan",
 				"addInfo" : "lordOfThunder",
 				"limiters" : [
+					"allOf",
+					{
+						"type" : "CREATURE_TYPE_LIMITER",
+						"creature" : "titan",
+						"includeUpgrades" : false
+					},
 					{
 						"type" : "HAS_ANOTHER_BONUS_LIMITER",
 						"bonusType" : "PRIMARY_SKILL",

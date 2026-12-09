@@ -18,8 +18,14 @@
 			},
 			"specialUpgrade" : {
 				"type" : "SPECIAL_UPGRADE",
-				"subtype" : "creature.paadGoldenSunElement",
-				"addInfo" : "creature.firebird"
+				"addInfo" : "creature.firebird",
+				"limiters" : [
+					{
+						"type" : "CREATURE_TYPE_LIMITER",
+						"creature" : "creature.paadGoldenSunElement",
+						"includeUpgrades" : false
+					}
+				]
 			}
 		},
 		"graphics" : {

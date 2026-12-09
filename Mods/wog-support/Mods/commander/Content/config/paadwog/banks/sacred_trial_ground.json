@@ -24,7 +24,7 @@
 				},
 				"aiValue" : 1500,
 				"resetParameters" : {
-					"period" : 7,
+					"days" : 7,
 					"visitors" : true,
 					"rewards" : true
 				},
