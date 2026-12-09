@@ -6,7 +6,7 @@
 	"contact" : "",
 	"modType" : "Heroes",
 	"compatibility" : {
-		"min" : "1.7.0"
+		"min" : "1.8.0"
 	},
 	"changelog" : {
 		"1.0.0" : [

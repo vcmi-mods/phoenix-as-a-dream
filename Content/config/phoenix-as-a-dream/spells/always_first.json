@@ -27,13 +27,18 @@
 				"targetModifier" : {
 					"smart" : false
 				},
-				"effects" : {
-					"initiativeFlat" : {
-						//						"addInfo" : 0,
-						"val" : 999999,
-						"valueType" : "INDEPENDENT_MAX",
-						"type" : "STACKS_SPEED",
-						"duration" : "STACK_GETS_TURN"
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"initiativeFlat" : {
+								//						"addInfo" : 0,
+								"val" : 999999,
+								"valueType" : "AT_LEAST",
+								"type" : "STACKS_SPEED",
+								"duration" : "STACK_GETS_TURN"
+							}
+						}
 					}
 				}
 			},

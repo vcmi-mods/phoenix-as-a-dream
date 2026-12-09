@@ -48,7 +48,7 @@
 			"undeadRaise" : {
 				"type" : "UNDEAD_RAISE_PERCENTAGE",
 				"val" : 0,
-				"valueType" : "INDEPENDENT_MIN",
+				"valueType" : "AT_MOST",
 				"limiters" : [
 					{
 						"type" : "HAS_ANOTHER_BONUS_LIMITER",

@@ -54,52 +54,112 @@
 			"bonuses" : {
 				"gaint2Firebird" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.giant",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "creature.giant",
+							"includeUpgrades" : false
+						}
+					],
 					"addInfo" : "creature.firebird"
 				},
 				"titan2Phoenix" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.titan",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "creature.titan",
+							"includeUpgrades" : false
+						}
+					],
 					"addInfo" : "creature.phoenix"
 				},
 				"firebird2Phoenix" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.firebird",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "creature.firebird",
+							"includeUpgrades" : false
+						}
+					],
 					"addInfo" : "creature.phoenix"
 				},
 				"ironGolem2FireElemental" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.ironGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "creature.ironGolem",
+							"includeUpgrades" : false
+						}
+					],
 					"addInfo" : "creature.fireElemental"
 				},
 				"stoneGolem2EnergyElemental" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.stoneGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "creature.stoneGolem",
+							"includeUpgrades" : false
+						}
+					],
 					"addInfo" : "creature.energyElemental"
 				},
 				"goldGolem2HotFlameElement" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.goldGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "creature.goldGolem",
+							"includeUpgrades" : false
+						}
+					],
 					"addInfo" : "creature.paadHotFlameElement"
 				},
 				"diamondGolemGolem2GoldenSunElement" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.diamondGolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "creature.diamondGolem",
+							"includeUpgrades" : false
+						}
+					],
 					"addInfo" : "creature.paadGoldenSunElement"
 				},
 				"fireElemental2EnergyElemental" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.fireElemental",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "creature.fireElemental",
+							"includeUpgrades" : false
+						}
+					],
 					"addInfo" : "creature.energyElemental"
 				},
 				"energyElemental2HotFlameElement" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.energyElemental",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "creature.energyElemental",
+							"includeUpgrades" : false
+						}
+					],
 					"addInfo" : "creature.paadHotFlameElement"
 				},
 				"hotFlameElement2GoldenSunElement" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.paadHotFlameElement",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "creature.paadHotFlameElement",
+							"includeUpgrades" : false
+						}
+					],
 					"addInfo" : "creature.paadGoldenSunElement"
 				}
 			}

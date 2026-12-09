@@ -8,7 +8,9 @@
 		"value" : 8000,
 		"bonuses" : {
 			"rebirth" : {
-				"type" : "REBIRTH",
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "rebirth",
+				"addInfo" : { "guaranteed" : false },
 				"val" : 20,
 				"valueType" : "ADDITIVE_VALUE"
 			},

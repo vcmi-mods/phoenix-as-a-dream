@@ -1,0 +1,76 @@
+name: VCMI 1.8 Startup QA
+on:
+  push:
+    branches: [vcmi-1.8]
+  pull_request:
+    branches: [vcmi-1.8]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  startup:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        variant: [standalone, wog]
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install VCMI
+        run: |
+          sudo add-apt-repository -y ppa:vcmi/vcmi-latest
+          sudo apt-get update
+          sudo apt-get install -y vcmi-1.8 p7zip-full
+      - name: Install placeholder data
+        run: |
+          mkdir -p ~/.local/share/vcmi/Mods ~/.config/vcmi
+          wget -q https://github.com/vcmi-mods/vcmi-test-data/releases/download/v2.0/heroes3.7z
+          7za x -o"$HOME/.local/share/vcmi/" heroes3.7z
+          ln -s "$PWD" ~/.local/share/vcmi/Mods/phoenix-as-a-dream
+      - name: Install WoG dependency
+        if: matrix.variant == 'wog'
+        run: |
+          git clone --no-checkout https://github.com/vcmi-mods/wake-of-gods.git ~/.local/share/vcmi/Mods/wake-of-gods
+          git -C ~/.local/share/vcmi/Mods/wake-of-gods checkout --detach 12285eb4d89f850b6c531201974f61a5028e17f0
+      - name: Configure mod preset
+        env:
+          VARIANT: ${{ matrix.variant }}
+        run: |
+          python3 - <<'PY'
+          import os, json
+          from pathlib import Path
+          root=Path.home()/'.local/share/vcmi/Mods'
+          mod='phoenix-as-a-dream'
+          wog=os.environ['VARIANT']=='wog'
+          mods=['vcmi','core',mod]
+          settings={mod:{'wog-support':wog,'wog-support.commander':wog,'wog-support.level8units':wog,'wog-support.new-maps':wog}}
+          if wog:
+              mods.append('wake-of-gods')
+              settings['wake-of-gods']={}
+              for p in (root/'wake-of-gods').rglob('mod.json'):
+                  parts=p.parent.relative_to(root/'wake-of-gods').parts
+                  key='.'.join(x.lower() for x in parts if x.lower()!='mods')
+                  if key:
+                      settings['wake-of-gods'][key]=key in ('commanders','level8units')
+          preset={'activePreset':'default','presets':{'default':{'mods':mods,'settings':settings}}}
+          (Path.home()/'.config/vcmi/modSettings.json').write_text(json.dumps(preset))
+          print(json.dumps(preset,indent=2))
+          PY
+      - name: Validate startup
+        env:
+          VARIANT: ${{ matrix.variant }}
+        run: |
+          set +e
+          vcmiserver --dummy-run > startup.log 2> error.log
+          rc=$?
+          set -e
+          cat startup.log error.log
+          test "$rc" -eq 0
+          grep -Fi 'Loading mod: OK (phoenix-as-a-dream)' startup.log
+          grep -F 'All game content loaded' startup.log
+          if [ "$VARIANT" = wog ]; then
+            for mod in wake-of-gods.commanders wake-of-gods.level8units phoenix-as-a-dream.wog-support phoenix-as-a-dream.wog-support.commander phoenix-as-a-dream.wog-support.level8units phoenix-as-a-dream.wog-support.new-maps; do
+              grep -Fi "Loading mod: OK ($mod)" startup.log
+            done
+          fi
+          test ! -s error.log

@@ -9,12 +9,24 @@
 			"bonuses" : {
 				"lordOfThunder2sacredPhoenix" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "lordOfThunder",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "lordOfThunder",
+							"includeUpgrades" : false
+						}
+					],
 					"addInfo" : "sacredPhoenix"
 				},
 				"phoenix2sacredPhoenix" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "phoenix",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "phoenix",
+							"includeUpgrades" : false
+						}
+					],
 					"addInfo" : "sacredPhoenix"
 				}
 			}

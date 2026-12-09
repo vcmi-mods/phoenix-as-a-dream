@@ -52,7 +52,7 @@
 			"avoidMagicResistance" : {
 				"type" : "MAGIC_RESISTANCE",
 				"val" : 0,
-				"valueType" : "INDEPENDENT_MIN"
+				"valueType" : "AT_MOST"
 			},
 			"suicide" : {
 				"type" : "MORE_DAMAGE_FROM_SPELL",
@@ -67,7 +67,7 @@
 			"reduceSpellDamageMax" : {
 				"type" : "SPELL_DAMAGE_REDUCTION",
 				"subtype" : "spellSchool.any",
-				"valueType" : "INDEPENDENT_MIN",
+				"valueType" : "AT_MOST",
 				"val" : 100
 			},
 			"canFly" : {
@@ -81,8 +81,9 @@
 				"type" : "MIND_IMMUNITY"
 			},
 			"alwaysFirst" : {
-				"type" : "ENCHANTED",
-				"subtype" : "spell.alwaysFirst"
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
+				"addInfo" : { "spell" : "phoenix-as-a-dream:alwaysFirst", "massive" : false }
 			},
 			"armageddon" : {
 				"type" : "ENCHANTER",
@@ -98,12 +99,12 @@
 			"armageddonPowerMin" : {
 				"type" : "CREATURE_SPELL_POWER",
 				"val" : 0,
-				"valueType" : "INDEPENDENT_MAX"
+				"valueType" : "AT_LEAST"
 			},
 			"casts" : {
 				"type" : "CASTS",
 				"val" : 999999,
-				"valueType" : "INDEPENDENT_MAX"
+				"valueType" : "AT_LEAST"
 			}
 		}
 	}

@@ -39,12 +39,17 @@
 				"targetModifier" : {
 					"smart" : true
 				},
-				"effects" : {
-					"fireVulnerable" : {
-						"val" : -50,
-						"type" : "SPELL_DAMAGE_REDUCTION",
-						"subtype" : "fire",
-						"duration" : "N_TURNS"
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"fireVulnerable" : {
+								"val" : -50,
+								"type" : "SPELL_DAMAGE_REDUCTION",
+								"subtype" : "fire",
+								"duration" : "N_TURNS"
+							}
+						}
 					}
 				}
 			},
@@ -58,18 +63,28 @@
 			},
 			"advanced" : {
 				"cost" : 5,
-				"effects" : {
-					"fireVulnerable" : {
-						"val" : -100
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"fireVulnerable" : {
+								"val" : -100
+							}
+						}
 					}
 				},
 				"description" : "{Advanced Fire Vulnerable}\r\n\r\nIncreasing the fire spell damage dealt to the target creature by 100%."
 			},
 			"expert" : {
 				"cost" : 5,
-				"effects" : {
-					"fireVulnerable" : {
-						"val" : -100
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"fireVulnerable" : {
+								"val" : -100
+							}
+						}
 					}
 				},
 				"range" : "X",

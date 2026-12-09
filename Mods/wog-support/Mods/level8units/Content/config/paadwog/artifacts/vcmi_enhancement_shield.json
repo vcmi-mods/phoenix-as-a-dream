@@ -55,8 +55,9 @@
 				"valueType" : "BASE_NUMBER"
 			},
 			"soulSteal1" : {
-				"subtype" : "soulStealPermanent",
-				"type" : "SOUL_STEAL",
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "soulSteal",
+				"addInfo" : { "permanent" : true },
 				"val" : 1,
 				"limiters" : [
 					"allOf",
@@ -75,8 +76,9 @@
 				]
 			},
 			"soulSteal2" : {
-				"subtype" : "soulStealPermanent",
-				"type" : "SOUL_STEAL",
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "soulSteal",
+				"addInfo" : { "permanent" : true },
 				"val" : 1,
 				"limiters" : [
 					"allOf",
@@ -95,8 +97,9 @@
 				]
 			},
 			"soulSteal3" : {
-				"subtype" : "soulStealPermanent",
-				"type" : "SOUL_STEAL",
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "soulSteal",
+				"addInfo" : { "permanent" : true },
 				"val" : 1,
 				"limiters" : [
 					"allOf",

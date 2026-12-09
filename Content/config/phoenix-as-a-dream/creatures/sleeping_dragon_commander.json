@@ -54,8 +54,9 @@
 				"val" : 10
 			},
 			"alwaysFirst" : {
-				"type" : "ENCHANTED",
-				"subtype" : "spell.alwaysFirst"
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
+				"addInfo" : { "spell" : "phoenix-as-a-dream:alwaysFirst", "massive" : false }
 			},
 			"castsAmount" : {
 				"type" : "CASTS",
@@ -64,12 +65,12 @@
 			"enchantMin" : {
 				"type" : "CREATURE_ENCHANT_POWER",
 				"val" : 1,
-				"valueType" : "INDEPENDENT_MAX"
+				"valueType" : "AT_LEAST"
 			},
 			"enchantMax" : {
 				"type" : "CREATURE_ENCHANT_POWER",
 				"val" : 1,
-				"valueType" : "INDEPENDENT_MIN"
+				"valueType" : "AT_MOST"
 			},
 			"fireVulnerable" : {
 				"type" : "ENCHANTER",
